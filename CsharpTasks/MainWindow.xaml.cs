@@ -310,5 +310,20 @@ namespace CsharpTasks
                 Log(veg.CleanFromDirt());
             }
         }
+
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+            OrganizationView sorterControl = new OrganizationView();
+            Window newWindow = new Window
+            {
+                Title = "Organization sorter",
+                Content = sorterControl,
+                Width = 600,
+                Height = 450,
+                Owner = this
+            };
+            newWindow.Show();
+
+        }
     }
 }

@@ -43,6 +43,7 @@
 
                 <TextBlock Text="Action Log:" FontSize="16" FontWeight="Bold" />
                 <TextBox x:Name="LogTextBlock" Height="250" IsReadOnly="True" VerticalScrollBarVisibility="Auto" TextWrapping="Wrap" />
+                <Button Content="Next Task" RenderTransformOrigin="1.992,0.703" Click="Button_Click"/>
 
             </StackPanel>
         </Border>
